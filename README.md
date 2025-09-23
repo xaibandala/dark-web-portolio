@@ -1,26 +1,16 @@
-# Welcome to your Lovable project
+# Dark Web Portfolio
 
 ## Project info
 
-**URL**: https://lovable.dev/projects/514ca366-32e4-4822-bc42-0b411f16956d
+## Getting Started
 
-## How can I edit this code?
+Run the app locally in a few steps.
 
-There are several ways of editing your application.
+**Prerequisites**
 
-**Use Lovable**
+- Node.js 18+ and npm installed — we recommend using nvm: [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/514ca366-32e4-4822-bc42-0b411f16956d) and start prompting.
-
-Changes made via Lovable will be committed automatically to this repo.
-
-**Use your preferred IDE**
-
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
-
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
-
-Follow these steps:
+**Clone and install**
 
 ```sh
 # Step 1: Clone the repository using the project's Git URL.
@@ -29,26 +19,53 @@ git clone <YOUR_GIT_URL>
 # Step 2: Navigate to the project directory.
 cd <YOUR_PROJECT_NAME>
 
-# Step 3: Install the necessary dependencies.
+# Step 3: Install dependencies.
 npm i
+```
 
-# Step 4: Start the development server with auto-reloading and an instant preview.
+Using pnpm or yarn instead?
+
+```sh
+# pnpm
+pnpm i
+
+# yarn
+yarn
+```
+
+**Start the dev server**
+
+```sh
 npm run dev
 ```
 
-**Edit a file directly in GitHub**
+Then open the app in your browser:
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+- Default Vite URL: http://localhost:5173
+- If 5173 is busy, Vite picks the next available port and prints it in the terminal.
 
-**Use GitHub Codespaces**
+Hot reload is enabled; edits under `src/` trigger instant updates.
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
+## Available scripts
+
+From `package.json`:
+
+```sh
+# Start development server
+npm run dev
+
+# Production build (outputs to dist/)
+npm run build
+
+# Development build (useful for debugging build issues)
+npm run build:dev
+
+# Preview the production build locally
+npm run preview
+
+# Lint the project
+npm run lint
+```
 
 ## What technologies are used for this project?
 
@@ -62,12 +79,18 @@ This project is built with:
 
 ## How can I deploy this project?
 
-Simply open [Lovable](https://lovable.dev/projects/514ca366-32e4-4822-bc42-0b411f16956d) and click on Share -> Publish.
+You can deploy this project to any static hosting or frontend platform:
 
-## Can I connect a custom domain to my Lovable project?
+- Vercel: zero-config for Vite/React. Push to GitHub and import the repo in Vercel.
+- Netlify: use the Vite preset. Build command: `npm run build`, Publish directory: `dist`.
+- GitHub Pages or any static host: run `npm run build` and upload the `dist/` folder.
 
-Yes, you can!
+## Custom domain
 
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
+You can connect a custom domain using your hosting provider:
 
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+- Vercel/Netlify: add your domain in the project settings and follow DNS instructions.
+- Other hosts: create an `A` or `CNAME` record pointing to your host, then configure the domain in the host’s dashboard.
+
+Refer to your provider’s documentation for exact steps.
+
